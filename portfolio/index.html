@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DANCE STUDIO VIBES</title>
+    <!-- Google Fonts & Font Awesome (アイコン用) -->
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="favicon.jpeg" type="image/png">
+    
+</head>
+
+<body>
+
+    <!-- ヘッダー -->
+    <header class="header">
+        <div class="header-container">
+            <h1 class="logo">DS-VIBES</h1>
+            <button class="menu-toggle" id="menuToggle" aria-label="メニューを開く">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav" id="navMenu">
+                <ul>
+                    <li><a href="#news">お知らせ</a></li>
+                    <li><a href="#concept">理念</a></li>
+                    <li><a href="#instructors">講師紹介</a></li>
+                    <li><a href="#lessons">クラス・料金</a></li>
+                    <li><a href="#gallery">ギャラリー</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#access">アクセス</a></li>
+                </ul>
+                <div class="nav-sns">
+                    <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                    <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 1. メインビジュアル -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>踊る楽しさ、<br class="sp-only">ここから始まる！</h2>
+            <p>幼児から中高生まで、初心者大歓迎のダンススタジオ</p>
+            <a href="#contact" class="btn btn-main pulse-animation">無料体験レッスンに申し込む</a>
+        </div>
+    </section>
+
+    <!-- 2. お知らせ -->
+    <section id="news" class="section news-section">
+        <h3 class="section-title"><span>NEWS</span>お知らせ</h3>
+        <ul class="news-list">
+            <li><span class="date">2026.06.15</span><span class="badge badge-event">イベント</span><a
+                    href="#">夏の無料体験キャンペーン受付開始！</a></li>
+            <li><span class="date">2026.06.01</span><span class="badge badge-info">重要</span><a href="#">発表会「VIBES STAGE
+                    2026」の写真をアップしました</a></li>
+        </ul>
+    </section>
+
+    <!-- 3. スタジオ理念 -->
+    <section id="concept" class="section bg-light">
+        <h3 class="section-title"><span>CONCEPT</span>スタジオの思い</h3>
+        <div class="container text-center">
+            <p class="lead-text">「ダンスを通じて、自信と笑顔を育てる」</p>
+            <p class="desc-text">
+                私たちのスタジオでは、技術の向上だけでなく、仲間と一緒に目標に向かって進む楽しさ、そして自分を表現する喜びを大切にしています。元気いっぱいのインストラクターが、一人ひとりのペースに合わせて丁寧に指導します！
+            </p>
+        </div>
+    </section>
+
+    <!-- 4. 講師紹介 -->
+    <section id="instructors" class="section">
+        <h3 class="section-title"><span>INSTRUCTORS</span>講師紹介</h3>
+        <div class="grid container">
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="instructor1.jpeg" alt="Takuya先生の顔写真" class="instructor-img">
+                </div>
+                <h4>Takuya 先生</h4>
+                <p class="subtitle">HIPHOP / 中高生クラス担当</p>
+                <p>ダンス歴15年。<br>
+                    有名アーティストのバックダンサー実績多数。<br>
+                    「基礎からカッコよく踊るコツを教えます！」</p>
+            </div>
+            <div class="card">
+                <div class="card-img-wrapper">
+                    <img src="instructor2.jpg" alt="Mei先生の顔写真" class="instructor-img">
+                </div>
+                <h4>Mei 先生</h4>
+                <p class="subtitle">K-POP / 幼児・小学生クラス担当</p>
+                <p>子ども向け指導歴8年。<br>
+                    「まずは音楽に合わせて、<br>
+                    楽しく体を動かすことから始めましょう！」</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. クラス・料金 -->
+    <section id="lessons" class="section bg-light">
+        <h3 class="section-title"><span>LESSONS</span>クラス・料金</h3>
+        <div class="grid container">
+            <div class="price-box">
+                <h4>キッズクラス (幼児〜小学生)</h4>
+                <p class="price">￥6,500 <span>/ 月（週1回）</span></p>
+                <p>リズム感を養い、ダンスの楽しさを知るクラスです。</p>
+            </div>
+            <div class="price-box">
+                <h4>ティーンズクラス (中高生)</h4>
+                <p class="price">￥8,000 <span>/ 月（週1回）</span></p>
+                <p>ヒップホップやジャズなど、本格的な技術を学びます。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. 体験レッスンの流れ -->
+    <section class="section">
+        <h3 class="section-title"><span>FLOW</span>体験レッスンの流れ</h3>
+        <div class="steps container">
+            <div class="step-item">
+                <div class="step-num">1</div>
+                <h4>スマホで予約</h4>
+                <p>予約フォームから希望の日時を選んで申し込み！</p>
+            </div>
+            <div class="step-item">
+                <div class="step-num">2</div>
+                <h4>スタジオへGO</h4>
+                <p>動きやすい服装とお水、室内シューズを持ってきてね！</p>
+            </div>
+            <div class="step-item">
+                <div class="step-num">3</div>
+                <h4>楽しくレッスン！</h4>
+                <p>先生や仲間と一緒に、思いっきり踊ってみよう！</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. 実績・写真ギャラリー -->
+    <section id="gallery" class="section bg-light">
+        <h3 class="section-title"><span>GALLERY</span>ギャラリー</h3>
+        <div class="grid container gallery-grid">
+            <div class="gallery-item">
+                <img src="dance2.webp" alt="発表会のステージ写真" class="gallery-img">
+                <p class="gallery-caption">輝くステージ！発表会</p>
+            </div>
+            <div class="gallery-item">
+                <img src="dance3.webp" alt="大会での集合写真" class="gallery-img">
+                <p class="gallery-caption">コンテストで準優勝！</p>
+            </div>
+            <div class="gallery-item">
+                <img src="dance1.webp" alt="普段のレッスン風景" class="gallery-img">
+                <p class="gallery-caption">みんなで楽しくレッスン♪</p>
+            </div>
+        </div>
+        <div class="text-center mt-2">
+            <p>日々の活動はSNSで発信中！</p>
+            <div class="sns-big-btns">
+                <a href="#" class="sns-btn-insta"><i class="fab fa-instagram"></i> Instagram</a>
+                <a href="#" class="sns-btn-tiktok"><i class="fab fa-tiktok"></i> TikTok</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. お客様の声 -->
+    <section class="section">
+        <h3 class="section-title"><span>VOICE</span>保護者・生徒の声</h3>
+        <div class="grid container">
+            <div class="voice-box">
+                <p class="voice-text">「引っ込み思案だった娘が、ダンスを始めてから自分から挨拶ができるようになり、とても明るくなりました！」</p>
+                <p class="voice-user">（小学2年生の保護者様）</p>
+            </div>
+            <div class="voice-box">
+                <p class="voice-text">「部活と両立して通っています。先生が優しくて教え方が上手なので、難しいステップもできるようになりました！」</p>
+                <p class="voice-user">（高校1年生 生徒）</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. よくある質問 -->
+    <section id="faq" class="section bg-light">
+        <h3 class="section-title"><span>FAQ</span>よくある質問</h3>
+        <div class="faq-container container">
+            <div class="faq-item">
+                <button class="faq-question">ダンスが全くの初めてですが大丈夫ですか？</button>
+                <div class="faq-answer">
+                    <p>もちろん大歓迎です！在籍している生徒の9割が未経験からのスタートですので、安心して体験レッスンへお越しください。</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question">体験レッスン時の持ち物は何が必要ですか？</button>
+                <div class="faq-answer">
+                    <p>動きやすい服装（Tシャツやスウェットなど）、室内用のスニーカー、汗拭きタオル、水分補給用のお水をお持ちください。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 10. アクセス -->
+    <section id="access" class="section">
+        <h3 class="section-title"><span>ACCESS</span>アクセス</h3>
+        <div class="container text-center">
+            <p><strong>ダンススタジオ VIBES</strong></p>
+            <p>〒000-0000 東京都渋谷区〇〇 1-2-3 〇〇ビル2F</p>
+            <p class="mb-2">「渋谷駅」西口から徒歩5分（近くにコインパーキングあり）</p>
+            <!-- Googleマップ埋め込み（ダミー枠） -->
+
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d51862.592675148786!2d139.65141633327775!3d35.66685503318945!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188cb2eb3108d1%3A0xf11cd9b2395b6677!2z5p2x5Lqs6YO95riL6LC35Yy6!5e0!3m2!1sja!2sjp!4v1781528442260!5m2!1sja!2sjp"
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <!-- 11. フッター -->
+    <footer id="contact" class="footer">
+        <div class="container text-center">
+            <h3>まずは無料体験から！</h3>
+            <a href="#" class="btn btn-main pulse-animation">体験レッスンを予約する</a>
+            <div class="footer-sns">
+                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                <a href="#" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+            </div>
+            <p class="copyright">&copy; 2026 DANCE STUDIO VIBES. Portfolio Work.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
